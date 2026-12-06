@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-slate-100 text-slate-800 font-sans">
+    <div class="min-h-screen flex flex-col md:flex-row">
+      <aside
+        class="w-full md:w-64 bg-lime-50 text-green-900 flex flex-col justify-between p-6"
+      >
+        <div class="">
+          <div class="flex items-center gap-3 mb-10">
+            <div
+              class="w-8 h-8 bg-lime-500 rounded-lg flex items-center justify-center font-bold text-lg"
+            >
+              T
+            </div>
+            <span class="text-xl font-bold tracking-wide">The School</span>
+          </div>
+          <nav class="pace-y-2">
+            <a
+              href="./index.html"
+              class="flex items-center mt-5 gap-3 px-4 py-3 text-slate-400 hover:bg-lime-500 hover:text-white rounded-xl transition"
+            >
+              <span>Home</span>
+            </a>
+            <a
+              href="./events.html"
+              class="flex items-center mt-5 gap-3 px-4 py-3 text-slate-400 hover:bg-lime-500 hover:text-white rounded-xl transition"
+            >
+              <span>Events</span>
+            </a>
+
+            <a
+              href="./profile.html"
+               class="mt-5 flex items-center gap-3 px-4 py-3 bg-lime-600 text-white rounded-xl transition"
+            >
+              <span>Student Profile</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-lime-400 flex items-center gap-3">
+          <div class="w-15 h-15 rounded-full overflow-hidden ">
+            <img src="./1.png" alt="" class="object-cover scale-120 mt-[3px]">
+            </div>
+          <div class="flex flex-col">
+          <p class="text-sm font-semibold">Student</p>
+            <p class="text-xs text-slate-400">Student</p>
+            </div>
+        </div>
+      </aside>
+
+                <!-- Main Page -->
+      <main class="flex-1 p-6 md:p-10 ">
+        <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+        <div>
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-900">YOUR PROFILE</h1>
+            <p class="text-slate-500 text-sm mt-1">Your Information</p>
+        </header>
+        <main>
+            <div class="border-b w-1/5">
+            <span class="text-slate-600 text-xl mt-10">Avatar</span>
+            <div class="w-20 h-20 rounded-full overflow-hidden ml-[-10px] mb-4">
+            <img src="./1.png" alt="" class="object-cover scale-120 mt-[3px]">
+            </div>
+            </div>
+
+            <div class="border-b w-1/5">
+                <div class="mt-4 mb-4">
+            <span class="text-slate-600 text-xl mt-10 ">Name: Student</span>
+            </div>
+            </div>
+
+            <div class="border-b w-1/5">
+                <div class="mt-4 mb-4">
+            <span class="text-slate-600 text-xl mt-10 ">Status: Student</span>
+            </div>
+            </div>
+            <div class="border-b w-1/5">
+                <div class="mt-4 mb-4">
+            <span class="text-slate-600 text-xl mt-10 ">Grade: 6</span>
+            </div>
+            </div>
+
+            <div class="border-b w-1/5">
+                <div class="mt-4 mb-4">
+            <span class="text-slate-600 text-xl mt-10 ">Age: 11</span>
+            </div>
+            </div>
+
+            <div class="border-b w-1/5">
+                <div class="mt-4 mb-4">
+            <span class="text-slate-600 text-xl mt-10 ">Clubs: Chess, Frontend</span>
+            </div>
+            </div>
+
+              <a href="./events.html" class="block w-[180px] mt-5 bg-lime-600 hover:bg-lime-700 active:scale-90 text-white font-medium px-5 py-3 rounded-xl shadow-sm transition duration-300 cursive-pointer">See Closest Events</a> 
+
+        </main>
+        </div>
+        
+      </main>
+    </div>
+  </body>
+</html>
